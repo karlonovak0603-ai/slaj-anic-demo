@@ -695,3 +695,13 @@ footer.site .foot-m .fm{border-color:var(--ink);color:var(--ink)}
   .legal{font-size:12px;line-height:17px;margin-top:24px}
 }
 @media (min-width:1001px){.loc2{grid-template-columns:auto 1fr auto}.loc2 dd{white-space:nowrap}}
+
+/* tim: fotografije svih djelatnika (sa starog sitea) */
+.staff{display:grid;grid-template-columns:repeat(6,1fr);gap:16px;margin-top:20px}
+.st{margin:0;display:flex;flex-direction:column;gap:8px}
+.st img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:4px;background:var(--blush-2)}
+.st figcaption{font-weight:700;font-size:15px;line-height:1.25}
+.st small{display:block;font-weight:500;font-size:13px;color:var(--muted);margin-top:2px}
+@media (max-width:1000px){.staff{grid-template-columns:repeat(4,1fr)}}
+@media (max-width:760px){.staff{grid-template-columns:repeat(2,1fr);gap:16px 12px}.st figcaption{font-size:14px}.st small{font-size:12px}}
+.st img{height:auto}
