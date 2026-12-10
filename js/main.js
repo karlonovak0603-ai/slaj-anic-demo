@@ -25,6 +25,8 @@
         document.getElementById(t.getAttribute('aria-controls')).hidden=!on;
         if(dots[k])dots[k].classList.toggle('on',on);
       });
+      var pm=sec.querySelector('.panel-more'), pn=document.getElementById(tabs[i].getAttribute('aria-controls'));
+      if(pm&&pn&&pn.dataset.more)pm.href=pn.dataset.more;
     }
     var pv=sec.querySelector('.sc-prev'), nx=sec.querySelector('.sc-next');
     if(pv)pv.addEventListener('click',function(){select((cur-1+tabs.length)%tabs.length)});
@@ -36,7 +38,7 @@
   var tpl=document.querySelector('.slide-ctl');
   if(tpl&&document.body.classList.contains('home')){
     var L=tpl.querySelector('.sc-prev').innerHTML, R=tpl.querySelector('.sc-next').innerHTML;
-    document.querySelectorAll('.rv-row,.areas,.team,.tech,.gallery').forEach(function(row){
+    document.querySelectorAll('.rv-row,.areas,.tech,.gallery').forEach(function(row){
       var items=[].slice.call(row.children); if(items.length<2)return;
       row.classList.add('mcar');
       var ctl=document.createElement('div'); ctl.className='slide-ctl mctl';

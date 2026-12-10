@@ -529,3 +529,169 @@ body.home header.site.menu-open .logo img{filter:brightness(0)}
 }
 @media (max-width:760px){.gallery.mcar{align-items:start}.gallery.mcar figure{height:auto!important;aspect-ratio:4/3!important}.gallery.mcar figure img{width:100%;height:100%;object-fit:cover}}
 @media (max-width:760px){body .gallery.mcar figure:nth-child(n){grid-row:auto!important;grid-column:auto!important}}
+
+/* === CP-MOBILE-WALLY (ChatGPT plan, 2026-12-10): struktura za oba ekrana === */
+.m-only{display:none}
+.more-row{display:flex;justify-content:center;margin-top:28px}
+/* tehnologija: ivory sekcija, lila donji panel kartice */
+.tech-sec .tech-card .tx{background:var(--euc)}
+/* tim: 3 velike fotografije */
+.team-3{grid-template-columns:repeat(3,1fr)}
+.team-3 .doc .ph{aspect-ratio:9/10}
+/* povijest: krace */
+.hist .founder{grid-template-columns:120px 1fr;margin-top:48px;padding-top:32px}
+.hist .founder img{width:120px;height:140px;object-fit:cover}
+.hist .founder h3{font-size:clamp(24px,2.4vw,34px);margin:6px 0 8px}
+.hist .founder p{opacity:.82;margin:0;max-width:60ch}
+.btn-inv{border-color:var(--ivory)!important;color:var(--ivory)!important}
+.btn-inv:hover{background:var(--ivory);color:var(--ink)!important}
+/* lokacija + prostor */
+.loc-sec .gallery{margin-top:40px}
+.loc2{display:grid;grid-template-columns:1fr 1.6fr auto;gap:24px 40px;align-items:end;margin-top:40px;padding-top:28px;border-top:1px solid var(--line)}
+.loc2-name{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:clamp(24px,2.4vw,34px);line-height:1}
+.loc2-addr{color:var(--plum);font-weight:700;margin-top:8px}
+.loc2 dl{display:grid;grid-template-columns:repeat(3,auto);gap:16px 28px;margin:0}
+.loc2 dt{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.loc2 dd{margin:4px 0 0;font-weight:600}
+.loc2 dd a{text-decoration:none}
+@media (max-width:1000px){.loc2{grid-template-columns:1fr}.loc2 dl{grid-template-columns:1fr 1fr}}
+/* traka logotipa */
+.brands-sec{padding-block:36px}
+.brands-sec .eyebrow{text-align:center;color:var(--muted)}
+.brands-sec .brands{margin-top:22px}
+/* zavrsni CTA + podnozje: jedna lila cjelina */
+.final-sec{padding-bottom:24px}
+.final-sec .btn-line{border-color:var(--ink);color:var(--ink)}
+footer.site{background:var(--euc);color:var(--ink);padding-top:24px}
+footer.site .logo-w,footer.site .fm-logo{filter:brightness(0)}
+.legal{border-top-color:rgba(38,40,43,.2)}
+footer.site .foot-m .fm{border-color:var(--ink);color:var(--ink)}
+
+/* === mobitel: Wallyjeve mjere === */
+@media (max-width:760px){
+  .m-only{display:inline-flex}
+  body{font-size:14px}
+  h2{font-size:28px;line-height:27.44px;letter-spacing:-.3px}
+  h3{font-size:20px;line-height:21px}
+  .section{padding-block:32px}
+  .lead,.section p{font-size:16px;line-height:21px}
+  .team-head{gap:16px}
+  .btn{min-height:45px;font-size:16px}
+  main .btn{min-width:224px;justify-content:center}
+  main .btn-line{min-height:47px}
+  .btn-row{flex-direction:column;align-items:flex-start;gap:10px}
+  .nav-right .btn{min-height:44px;padding:0 14px;font-size:15px}
+  .slide-ctl,.mctl{gap:24px}
+  .slide-ctl button{width:44px;height:44px}
+  .more-row{margin-top:24px}
+  /* hero */
+  .hero-full{height:auto;min-height:592px}
+  .hero-full>img{object-position:58% center}
+  .hero-full .hero-grid{padding:90px 20px 24px;gap:0}
+  .hero-full h1{font-size:60px;line-height:48px;letter-spacing:-1.5px;margin:0 0 16px}
+  .hero-meta{font-size:11px;line-height:15px;margin-bottom:20px}
+  .hero-side p{font-size:14px;line-height:19.6px;margin:0 0 20px}
+  .hero-side .btn{width:224px;min-height:45px;margin-bottom:20px}
+  .rating-hero{font-size:12px;line-height:16px}
+  /* marquee + koraci */
+  .box .marquee{height:64px} .box .marquee-item{font-size:20px;line-height:22px}
+  .box-in{padding:20px}
+  .steps-intro .btn{display:none}
+  .box .step{display:grid;grid-template-columns:100px minmax(0,1fr);gap:20px;padding:24px 0;border-bottom:1px solid var(--ink)}
+  .box .step .num{font-size:160px;line-height:128px}
+  .box .step .badge{font-size:12px;line-height:13px;padding:10px 12px}
+  .box .step h3{font-size:20px;line-height:21px}
+  .box .step p{font-size:16px;line-height:21px}
+  .steps-cta{margin-top:24px;width:224px}
+  /* problemi */
+  .tabs{gap:20px;margin-top:24px} .tab{font-size:14px;line-height:20px}
+  .panel{margin-top:24px}
+  .panel .ph{aspect-ratio:1.64/1}
+  .panel .ov{padding:14px}
+  .panel .ov .q{font-size:30px;line-height:28px}
+  .panel .tx{padding:16px;min-height:250px}
+  .panel .big{font-size:96px;line-height:86px}
+  .panel .big.big-word{font-size:68px;line-height:64px}
+  .panel .big-cap{font-size:17px;line-height:21px}
+  .panel .src{font-size:12px;line-height:16.8px}
+  .slide-ctl{margin-top:32px}
+  /* podrucja */
+  #usluge{padding-block:20px}
+  #usluge .lead{display:none}
+  .areas.mcar{margin-top:16px}
+  .areas .area .ph{aspect-ratio:16/9!important}
+  .area .tx{padding:14px}
+  .area h3{font-size:22px;line-height:22px}
+  .area .tx p{font-size:14px;line-height:19.6px}
+  .area .more{font-size:14px;line-height:20px}
+  /* tehnologija */
+  .tech-card .ph{aspect-ratio:4/3!important}
+  .tech-card .tx{padding:16px}
+  .tech-card .tx .k{font-size:44px;line-height:44px}
+  .tech-card h3{font-size:22px;line-height:23px}
+  .tech-card .tx p{font-size:15px;line-height:20px}
+  /* matrica */
+  .matrix-wrap{gap:24px}
+  .matrix th,.matrix td{padding:12px 10px;font-size:15px;line-height:19px}
+  .matrix td small{display:none}
+  .matrix tbody tr{height:64px}
+  .matrix .yes{width:90px}
+  .matrix thead .yes{font-size:20px;padding-block:18px}
+  .chk{width:30px;height:30px}
+  /* recenzije */
+  .reviews{padding:20px 10px}
+  .reviews .wrap{padding-inline:10px}
+  .rv{padding:16px;border-radius:4px}
+  .rv blockquote{font-size:16px;line-height:21px}
+  .rv figcaption{font-size:14px;line-height:18px}
+  .rv figcaption span{font-size:12px;line-height:16px}
+  .rv-note{font-size:12px;line-height:17px}
+  /* tim */
+  .team-sec{padding-block:20px}
+  .team-3{grid-template-columns:1fr;gap:20px;margin-top:24px}
+  .team-3 .doc .t{font-size:12px;line-height:16px}
+  .team-3 .doc h3{font-size:22px;line-height:23px}
+  .team-3 .doc .s{font-size:14px;line-height:19px}
+  /* povijest */
+  .timeline{margin-top:24px;border-top:1px solid rgba(251,249,246,.4)}
+  .tl{display:grid;grid-template-columns:100px 1fr;gap:16px;align-items:baseline;padding:16px 0 0}
+  .tl .y{font-size:44px;line-height:44px}
+  .tl p{margin:0;font-size:14px;line-height:19.6px}
+  .hist .founder{grid-template-columns:84px 1fr;gap:16px;margin-top:24px;padding-top:20px}
+  .hist .founder img{width:84px;height:98px;max-width:none}
+  .hist .founder h3{font-size:20px;line-height:21px}
+  .hist .founder p{font-size:14px;line-height:19.6px}
+  /* lokacija */
+  .loc-sec .gallery.mcar{margin-top:24px}
+  .loc2{grid-template-columns:1fr;gap:12px;margin-top:24px;padding-top:0;border-top:0}
+  .loc2-name{font-size:24px;line-height:24px}
+  .loc2-addr{font-size:14px;line-height:20px}
+  .loc2 dl{grid-template-columns:1fr;gap:12px}
+  .loc2 dt{font-size:12px;line-height:16px}
+  .loc2 dd{font-size:15px;line-height:20px}
+  /* logotipi */
+  .brands-sec{padding:20px}
+  .brands-sec .brands{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:14px;justify-items:center}
+  .brands-sec .brands img{max-height:26px;height:26px;max-width:100%}
+  .brands-sec .brands img.dark{height:30px;max-height:30px}
+  /* FAQ */
+  .faq-grid{gap:24px}
+  details{border-top:1px solid rgba(38,40,43,.15)} details:last-child{border-bottom:1px solid rgba(38,40,43,.15)}
+  summary{font-size:15px;line-height:20px;min-height:56px;padding:16px 0}
+  details .ans{font-size:14px;line-height:20px;padding-bottom:16px}
+  summary .pm{width:20px;height:20px;border:0;border-radius:2px;background:var(--euc)}
+  summary .pm svg{width:12px;height:12px}
+  /* zavrsni CTA + podnozje */
+  .final-sec{padding:32px 0 8px}
+  .final h2{font-size:32px;line-height:30px}
+  .final p{font-size:15px;line-height:21px}
+  .final .btn-row{align-items:stretch;width:100%}
+  .final .btn{width:100%;min-height:47px}
+  footer.site{padding:8px 0 32px}
+  .foot-m{gap:6px}
+  .foot-m .btn{min-height:47px}
+  .fm-logo{max-width:350px;margin:32px 0 12px}
+  .fm-c{font-size:13px;line-height:18px}
+  .legal{font-size:12px;line-height:17px;margin-top:24px}
+}
+@media (min-width:1001px){.loc2{grid-template-columns:auto 1fr auto}.loc2 dd{white-space:nowrap}}
