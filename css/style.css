@@ -705,3 +705,6 @@ footer.site .foot-m .fm{border-color:var(--ink);color:var(--ink)}
 @media (max-width:1000px){.staff{grid-template-columns:repeat(4,1fr)}}
 @media (max-width:760px){.staff{grid-template-columns:repeat(2,1fr);gap:16px 12px}.st figcaption{font-size:14px}.st small{font-size:12px}}
 .st img{height:auto}
+
+/* vrtuljci na mobitelu: samo vodoravno pomicanje, okomiti potez skrola stranicu */
+@media (max-width:760px){.mcar{overflow-y:hidden!important;overscroll-behavior-x:contain;touch-action:pan-x pan-y}.mcar>.reveal{transform:none!important}}
