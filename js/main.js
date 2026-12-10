@@ -32,6 +32,27 @@
     select(0);
   });
 
+  // naslovnica na mobitelu: kartice kao vrtuljak sa strelicama i tockicama (kao Wally)
+  var tpl=document.querySelector('.slide-ctl');
+  if(tpl&&document.body.classList.contains('home')){
+    var L=tpl.querySelector('.sc-prev').innerHTML, R=tpl.querySelector('.sc-next').innerHTML;
+    document.querySelectorAll('.rv-row,.areas,.team,.tech,.gallery').forEach(function(row){
+      var items=[].slice.call(row.children); if(items.length<2)return;
+      row.classList.add('mcar');
+      var ctl=document.createElement('div'); ctl.className='slide-ctl mctl';
+      ctl.innerHTML='<button class="sc-prev" aria-label="Prethodno">'+L+'</button><div class="dots" aria-hidden="true">'+items.map(function(){return '<span></span>'}).join('')+'</div><button class="sc-next" aria-label="Sljedeće">'+R+'</button>';
+      row.parentNode.insertBefore(ctl,row.nextSibling);
+      var dots=ctl.querySelectorAll('.dots span');
+      function step(){return items[1].offsetLeft-items[0].offsetLeft||row.clientWidth}
+      function cur(){return Math.max(0,Math.min(items.length-1,Math.round(row.scrollLeft/step())))}
+      function mark(){var c=cur();dots.forEach(function(d,k){d.classList.toggle('on',k===c)})}
+      function go(i){i=(i+items.length)%items.length;row.scrollTo({left:i*step(),behavior:'smooth'})}
+      ctl.querySelector('.sc-prev').addEventListener('click',function(){go(cur()-1)});
+      ctl.querySelector('.sc-next').addEventListener('click',function(){go(cur()+1)});
+      row.addEventListener('scroll',mark,{passive:true}); mark();
+    });
+  }
+
   // reveal
   if('IntersectionObserver' in window){
     var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
